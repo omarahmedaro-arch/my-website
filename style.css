@@ -1,0 +1,279 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap');
+
+
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+   scroll-behavior: smooth;
+    font-family: "Poppins", sans-serif;
+}
+body{
+    background-color: #222831;
+}
+.logo{
+
+    width: 115px;
+    height: 80px;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 2rem auto;
+    max-width: 1200px;
+    padding: 0 0.5rem;
+}
+.itme ul{
+    display: flex;
+    list-style-type: none;
+    gap: 2rem;
+}
+.itme a{
+    text-decoration: none;
+    color: white;
+}
+.itme a:hover {
+   color: #00adb5;
+}
+hr{
+    opacity: 10%;
+    position: relative;
+    bottom: 1cm;
+}
+.hero{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    max-width: 1200px;
+    margin: 2.5rem auto;   
+}
+.heroing{
+    height: 500px;
+}
+.arrow{
+    position: relative;
+    bottom: 1cm;
+
+}
+.herosub{
+    display: flex;
+    flex-direction: column;
+    gap:  3rem;
+}
+.name{
+    font-size: 3rem;
+    color: white;
+}
+.title{
+    position: relative;
+    bottom: 0.8cm;
+    font-size: 3.5rem;
+    color: #00adb5;
+}
+.hirme{
+    position: relative;
+    bottom: 1cm;
+        text-decoration: none;
+        color: white;
+        background-color: #00adb5;
+        border-radius: 25px;
+        padding: 0.5rem 1.5rem;
+        text-shadow: 0px 4px 4px rgba(0, 0, 0, 0.5);
+}
+.herobtns a:hover{
+    color: rgb(9, 9, 9);
+}
+.aboutme{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 5rem auto;
+    gap: 10rem;
+    max-width: 1200px;
+}
+.container{
+    display: flex;
+    flex-direction: column;
+}
+.texttitle{
+        display: flex;
+        align-items: center;
+         gap: 5px;
+         font-size: 2rem;
+}
+.abname{
+    color: white;
+}
+.abtitle{
+    color: #00adb5;
+}
+.aboutpar{
+    text-align: justify;
+    color: #abe9ece5;
+}
+.Works{
+    background-image: url(./assets/svg/background.svg);
+    padding: 10rem 10rem;
+    margin: 5rem 0rem;
+}
+.wcontainer{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: left;
+    margin: 5rem auto;
+    max-width: 1200px;
+}
+.protitle{
+    display: flex;
+    align-items: center;
+    justify-content: left;
+    gap: 5px;
+}
+.Works ul{
+    display: flex;
+    list-style-type: none;
+    justify-content: space-between;
+    align-items: center;
+}
+.Works li{
+    border-radius: 16px;
+    background-color: rgba(57, 62, 70, 0.5);
+    backdrop-filter: blur(4px);
+    padding: 1rem 4rem;
+    margin: 1cm;
+}
+.Works li img{
+    width: 200px;
+    height: 200px;
+    object-fit: contain;
+    transition: transform 0.2s;
+}
+.Works li:hover{
+    transform: scale(1.1);
+}
+.concontainer{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    gap: 2rem;
+    margin: 2rem auto;
+    max-width: 1200px;
+}
+.titlecon{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    margin-bottom: 10px;
+    font-size: 3rem;
+}
+.content{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20rem;
+    margin-right: 5rem;
+}
+.content h3, .content a{
+    color: #ffffff;
+    text-decoration: none;
+}
+.emailanphone{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+}
+.socialmadia{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 3rem;
+}
+.socialmadia a{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50px;
+    background-color:  rgba(57, 62, 70, 0.5);
+    backdrop-filter: blur(4px);
+    padding: 1rem;
+}
+.socialmadia img{
+    width: 24px;
+    height: 24px;
+}
+footer{
+    color: white;
+    padding: 2rem;
+    text-align: center;
+}
+@media (max-width: 1023px){
+  header {
+    margin-left: 1rem;
+    margin-right: 1rem;
+  }
+  .hero {
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+  }
+  .heroing {
+    width: 400px;
+  }
+  .name,
+  .title {
+    font-size: 2rem;
+  }
+  .arrow {
+    display: none;
+  }
+  .aboutme{
+    flex-direction: column-reverse;
+    align-items: center;
+    gap: 2rem;
+  }
+  .aboutpar{
+    align-items: center;
+    margin: 0rem 5rem;
+    gap: 1rem;
+  }
+  .abname,
+  .abtitle {
+    font-size: 2rem;
+  }
+  .lightbuld {
+    width: 60px;
+  }
+  .aboutming {
+    width: 400px;
+  }
+  .Works {
+    padding: 0;
+  }
+  .wcontainer {
+    padding: 5rem 0rem;
+    gap: 3rem;
+  }
+  .protitle {
+    margin-left: 1rem;
+  }
+  .Works ul {
+    flex-direction: column;
+    gap: 1rem;
+  }
+  .concontainer {
+    margin: 10rem 5rem;
+    gap: 2rem;
+  }
+  .content {
+    flex-direction: column;
+    gap: 1rem;
+    margin-right: 0;
+  }
+}
